@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "profiles": {
+    "shared": {
+      "description": "Always installed: craft, architecture, git, security, testing, the planner and implementation agents.",
+      "skills": [
+        "skills/shared/*"
+      ],
+      "rules": [
+        "rules/shared/*.md"
+      ],
+      "style_guides": [],
+      "agents": [
+        "agents/*.md"
+      ],
+      "templates": [
+        "templates/sdlc/*.md"
+      ],
+      "hooks": [
+        "hooks/*.py"
+      ],
+      "seeds": {
+        "REVIEW.md": "templates/REVIEW.md",
+        "docs/agents/notes.md": "templates/project/notes.md"
+      }
+    },
+    "angular-web": {
+      "description": "Web: JavaScript, TypeScript, Angular, web UI quality, accessibility, performance and Playwright testing.",
+      "skills": [
+        "skills/web/*"
+      ],
+      "rules": [
+        "rules/web/*.md"
+      ],
+      "style_guides": [
+        "style-guide/*.md"
+      ],
+      "agents": []
+    },
+    "ionic": {
+      "description": "Ionic + Capacitor (Angular flavor).",
+      "requires": [
+        "angular-web"
+      ],
+      "skills": [
+        "skills/mobile/ionic/*"
+      ],
+      "rules": [
+        "rules/mobile/ionic/*.md"
+      ],
+      "style_guides": [],
+      "agents": []
+    },
+    "ios": {
+      "description": "Native iOS: Swift, SwiftUI, Swift Concurrency.",
+      "skills": [
+        "skills/mobile/ios/*"
+      ],
+      "rules": [
+        "rules/mobile/ios/*.md"
+      ],
+      "style_guides": [],
+      "agents": []
+    },
+    "android": {
+      "description": "Native Android: Kotlin, Jetpack Compose.",
+      "skills": [
+        "skills/mobile/android/*"
+      ],
+      "rules": [
+        "rules/mobile/android/*.md"
+      ],
+      "style_guides": [],
+      "agents": []
+    }
+  }
+}

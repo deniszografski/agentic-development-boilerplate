@@ -1,0 +1,24 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Python (scripts/)
+__pycache__/
+*.pyc
+
+# Personal agent settings (team settings in .claude/settings.json are committed)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.p8
+*.mobileprovision
